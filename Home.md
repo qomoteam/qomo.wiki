@@ -1,5 +1,5 @@
 Welcome to the qomo wiki!
 
-[[User Guide]]
+- [[User Guide]]
 
-[[Developer Guide]]
+- [[Developer Guide]]
